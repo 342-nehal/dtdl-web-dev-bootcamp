@@ -1,0 +1,30 @@
+index.html
+  s_b4697dd4ced899::t_9412e26abb0697 7
+styles.css
+  s_b4697dd4ced899::t_8f3a998406d09a 1-11,13-25,27-31,33-43,45
+  s_b4697dd4ced899::t_3945be0162d5b6 12
+  s_b4697dd4ced899::t_a3aa647c09beca 32
+  s_b4697dd4ced899::t_de312b2f0daa11 26
+  s_b4697dd4ced899::t_bc219289ef0188 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "73cba2a6842cd7ef268b55aa58d902a4ec212e58",
+  "prompts": {},
+  "humans": {
+    "h_41d0c661cb4615": {
+      "author": "nehal <nehal@telekom-digital.com>"
+    }
+  },
+  "sessions": {
+    "s_b4697dd4ced899": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e4495712-9d72-427c-a247-d930531893ea",
+        "model": "auto-smart"
+      },
+      "human_author": "nehal <nehal@telekom-digital.com>"
+    }
+  }
+}
