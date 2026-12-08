@@ -1,0 +1,19 @@
+styles.css
+  s_b4697dd4ced899::t_c7b3323ac5125d 92-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "81796e12517edce0ca654df80c0e0b144026233e",
+  "prompts": {},
+  "sessions": {
+    "s_b4697dd4ced899": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e4495712-9d72-427c-a247-d930531893ea",
+        "model": "auto-smart"
+      },
+      "human_author": "nehal <nehal@telekom-digital.com>"
+    }
+  }
+}
