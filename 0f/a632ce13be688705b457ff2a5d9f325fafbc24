@@ -1,0 +1,16 @@
+index.html
+  h_41d0c661cb4615 1-62
+.gitignore
+  h_41d0c661cb4615 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0fa632ce13be688705b457ff2a5d9f325fafbc24",
+  "prompts": {},
+  "humans": {
+    "h_41d0c661cb4615": {
+      "author": "nehal <nehal@telekom-digital.com>"
+    }
+  }
+}
